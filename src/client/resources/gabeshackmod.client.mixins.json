@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.gabeshackmod.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinClientPlayer",
+    "MixinGameRenderer",
+    "MixinLocalPlayer",
+    "MixinLivingEntity",
+    "MixinFluidStateAccess",
+    "MixinMouseHandler"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

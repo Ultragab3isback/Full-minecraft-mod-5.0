@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "gabeshackmod",
+  "version": "${version}",
+  "name": "Gabe's Hack Mod",
+  "description": "A toggleable utility/hack mod for Minecraft 1.21.11",
+  "authors": ["Gabe"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gabeshackmod.client.GabesHackModClient"
+    ]
+  },
+  "mixins": [
+    "gabeshackmod.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
